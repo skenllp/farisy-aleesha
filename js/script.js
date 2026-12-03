@@ -972,8 +972,8 @@ document.addEventListener("DOMContentLoaded", initFloatingFlowers);
   var GCAL_URL = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
     "&text=" + encodeURIComponent("Wedding Reminder — Salmanul Farisy & Aleesha") +
     "&dates=20270103T033000Z/20270103T043000Z" +
-    "&details=" + encodeURIComponent("Wedding reminder for the marriage celebrations of Salmanul Farisy & Aleesha.\n\nReception Time: 6:00 PM – 9:00 PM\nDate: Sunday, 3 January 2027\nVenue Location: https://maps.app.goo.gl/XEPXWruf9S4tPvzz7") +
-    "&location=" + encodeURIComponent("https://maps.app.goo.gl/XEPXWruf9S4tPvzz7");
+    "&details=" + encodeURIComponent("Wedding reminder for the marriage celebrations of Salmanul Farisy & Aleesha.\n\nReception Time: 6:00 PM – 9:00 PM\nDate: Sunday, 3 January 2027\nVenue Location: https://maps.app.goo.gl/6mcarnvdhMC1Gh8f7") +
+    "&location=" + encodeURIComponent("https://maps.app.goo.gl/6mcarnvdhMC1Gh8f7");
 
   function generateICS() {
     var ics = [
@@ -988,8 +988,8 @@ document.addEventListener("DOMContentLoaded", initFloatingFlowers);
       "DTSTART:20270103T033000Z",
       "DTEND:20270103T043000Z",
       "SUMMARY:Wedding Reminder \u2014 Salmanul Farisy & Aleesha",
-      "DESCRIPTION:Wedding reminder for the marriage celebrations of Salmanul Farisy & Aleesha.\\n\\nReception Time: 6:00 PM \u2013 9:00 PM\\nDate: Sunday, 3 January 2027\\nVenue Location: https://maps.app.goo.gl/XEPXWruf9S4tPvzz7",
-      "LOCATION:https://maps.app.goo.gl/XEPXWruf9S4tPvzz7",
+      "DESCRIPTION:Wedding reminder for the marriage celebrations of Salmanul Farisy & Aleesha.\\n\\nReception Time: 6:00 PM \u2013 9:00 PM\\nDate: Sunday, 3 January 2027\\nVenue Location: https://maps.app.goo.gl/6mcarnvdhMC1Gh8f7",
+      "LOCATION:https://maps.app.goo.gl/6mcarnvdhMC1Gh8f7",
       "STATUS:CONFIRMED",
       "BEGIN:VALARM",
       "TRIGGER:-PT0M",
